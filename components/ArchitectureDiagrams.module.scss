@@ -1,0 +1,105 @@
+@use '../styles/mixins' as *;
+
+.wrap {
+  margin-bottom: clamp(3.5rem, 6vw, 5.5rem);
+}
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.label {
+  display: block;
+  @include mono;
+  font-size: 0.62rem;
+  color: var(--accent);
+  margin-bottom: 0.45rem;
+}
+
+.title {
+  @include serif-heading;
+  font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+}
+
+.list {
+  border-top: 1px solid var(--line);
+}
+
+.row {
+  padding-block: 1.75rem;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.rowHead {
+  display: flex;
+  align-items: baseline;
+  gap: 0.85rem;
+
+  h4 {
+    font-family: var(--font-serif);
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: var(--ink);
+  }
+}
+
+.idx {
+  @include mono;
+  font-size: 0.62rem;
+  color: var(--accent);
+}
+
+.flow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+
+  @include respond(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include respond(sm) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stepWrap {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.node {
+  flex: 1;
+  padding: 0.9rem 1rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+
+  strong {
+    font-family: var(--font-sans);
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  span {
+    @include mono;
+    font-size: 0.58rem;
+    color: var(--ink-muted);
+  }
+}
+
+.arrow {
+  color: var(--accent);
+  flex-shrink: 0;
+
+  @include respond(md) {
+    display: none;
+  }
+}

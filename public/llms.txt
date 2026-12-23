@@ -1,0 +1,19 @@
+# Bariq Ishtiaq Malik
+
+> Computer Science and Engineering student at Chandigarh University, India (July 2025 – July 2029). Aspiring software engineer focused on full-stack web development, data structures and algorithms, systems programming (C++20), Java software engineering, and Python automation.
+
+## Key Links
+- GitHub: https://github.com/bariiqmalik
+- LinkedIn: https://www.linkedin.com/in/bariqmaliik
+- Full AI Profile: /llms-full.txt
+- Structured Markdown Profile: /ai.md
+
+## Featured Projects
+- [UniGrade Pro](https://github.com/bariiqmalik/unigrade-pro): Student academic dashboard (Next.js 15, React 19, TypeScript, Recharts, Radix UI). Live: https://unigrade-pro.vercel.app
+- [NetOpt](https://github.com/bariiqmalik/netopt): C++20 network cable optimization engine using MST algorithms, CSR graph storage, DSU, and Indexed 4-ary Min-Heap. Demo: https://bariiqmalik.github.io/netopt/
+- [Fitting Room AI](https://github.com/bariiqmalik/fitcheck): Digital wardrobe and rule-based outfit recommendation web app (React, TypeScript, Vite, Supabase, PostgreSQL).
+- [Kisan Mandi Connect](https://github.com/bariiqmalik/kisan-mandi-connect): Agricultural decision-support application (Core Java 17, Dijkstra, 0/1 Knapsack, Top-K Heap, JUnit 5). Live: https://kisan-mandi-connect.vercel.app
+- [CityFix](https://github.com/bariiqmalik/cityfix-infrastructure-prioritizer): Municipal infrastructure repair prioritizer (Java, Spring Boot, SQL, Binary Max-Heap).
+
+## Target Opportunities
+Software engineering internships, full-stack development internships, frontend development opportunities, backend learning opportunities, part-time web development, and collaborative software projects.

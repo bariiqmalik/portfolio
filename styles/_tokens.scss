@@ -1,0 +1,47 @@
+// Editorial Futuristic Tokens — Bariq Ishtiaq Malik
+// Matte carbon black, bone ivory, brushed titanium, pale sage-silver accent.
+// Zero AI blue, zero neon purple, zero orange copying.
+
+:root {
+  --bg: #070707;
+  --bg-elevated: #0d0d0d;
+  --surface: #131312;
+  --surface-hover: #1a1a18;
+
+  --ink: #f0ece4;
+  --ink-secondary: #a8a49c;
+  --ink-muted: #7a766f;
+
+  --ivory-solid: #ede9e0;
+  --ivory-ink: #070707;
+
+  --line: rgba(240, 236, 228, 0.1);
+  --line-strong: rgba(240, 236, 228, 0.22);
+  --line-warm: rgba(200, 211, 197, 0.42);
+
+  // Brushed sage-silver — quiet, architectural, non-AI futuristic accent
+  --accent: #c8d3c5;
+  --accent-soft: rgba(200, 211, 197, 0.12);
+  --accent-cyan: #e8eee5;
+  --amber-glow: rgba(200, 211, 197, 0.08);
+
+  // Typography
+  --font-serif: var(--font-instrument-serif), 'Instrument Serif', Georgia, serif;
+  --font-sans: var(--font-inter), 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), 'IBM Plex Mono', ui-monospace, monospace;
+
+  // Layout
+  --max-w: 1380px;
+  --gutter: clamp(1.25rem, 3.6vw, 3.5rem);
+  --nav-h: 72px;
+
+  // Silky easing
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  // Z-Layers
+  --z-content: 10;
+  --z-nav: 50;
+  --z-toggle: 60;
+  --z-overlay: 90;
+  --z-cursor: 120;
+}

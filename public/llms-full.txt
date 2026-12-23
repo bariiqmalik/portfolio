@@ -1,0 +1,58 @@
+# Bariq Ishtiaq Malik — Detailed Profile
+
+## Professional Identity
+- Full Name: Bariq Ishtiaq Malik
+- Category: Computer Science & Engineering Student | Aspiring Software Engineer | Full-Stack Developer
+- Institution: Chandigarh University, India
+- Degree: Bachelor of Engineering in Computer Science and Engineering (July 2025 – July 2029)
+- Career Stage: Student / Early Career
+- Academic Areas: Software Architecture, Data Structures, Web Technologies, Advanced Programming
+
+## Links
+- GitHub: https://github.com/bariiqmalik
+- LinkedIn: https://www.linkedin.com/in/bariqmaliik
+
+## Technical Skills
+- Programming Languages: C, C++, C++20, Java (actively strengthening), Java 17, Python, JavaScript, TypeScript
+- Frontend Development: HTML5, CSS3, Responsive Web Design, React, React 19, Next.js 15, Tailwind CSS, Vite, Framer Motion, Radix UI
+- Backend & Databases: Supabase, PostgreSQL, SQL, Supabase Authentication, Row-Level Security, Supabase Storage, REST API concepts, Gmail API integration
+- Data Structures & Algorithms: Dijkstra's Algorithm, Prim's Algorithm, Kruskal's Algorithm, Minimum Spanning Trees, Dynamic Programming, 0/1 Knapsack, Binary Max-Heap, Indexed 4-ary Min-Heap, Disjoint Set Union, Compressed Sparse Row, Merge Sort, Quick Sort, Binary Search Trees
+- Developer Tools: Git, GitHub, CMake, Maven, JUnit 5, Vercel, Selenium, AI-assisted development tools
+
+## Featured Projects
+
+### 1. UniGrade Pro — Student Academic Dashboard
+- Stack: Next.js 15, React 19, TypeScript, Tailwind CSS, Recharts, Radix UI, Framer Motion
+- Features: SGPA/GPA calculator, CGPA tracking and planning, attendance tracker and prediction, exam marks predictor, PDF academic report generation, interactive visualizations, dark/light themes.
+- GitHub: https://github.com/bariiqmalik/unigrade-pro
+- Live: https://unigrade-pro.vercel.app
+
+### 2. NetOpt — Network Cable Optimization Engine
+- Stack: C++20, Graph Theory, CMake, Data Structures and Algorithms, Python utilities
+- Features: Kruskal's algorithm, Prim's algorithm, Indexed 4-ary Min-Heap, Disjoint Set Union, Compressed Sparse Row representation, algorithm replay visualization, failure-resilience analysis, benchmarking and validation.
+- GitHub: https://github.com/bariiqmalik/netopt
+- Demo: https://bariiqmalik.github.io/netopt/
+
+### 3. Fitting Room AI — Personal AI Stylist & Smart Wardrobe
+- Stack: React, TypeScript, Vite, Tailwind CSS, Supabase, PostgreSQL, Supabase Authentication & Storage
+- Features: User authentication, Google OAuth, digital wardrobe management, body/face-shape calibration, color/undertone preferences, occasion-based and weather-aware recommendations, saved outfits and styling explanations.
+- Accuracy note: Uses a documented rule-based recommendation engine, not a trained machine-learning model.
+- GitHub: https://github.com/bariiqmalik/fitcheck
+
+### 4. Kisan Mandi Connect — Agricultural Decision Support System
+- Stack: Core Java 17, Data Structures and Algorithms, Maven, JUnit 5
+- Features: Wholesale market price comparison, transportation cost calculation, net profit estimation, Dijkstra's shortest-path algorithm, 0/1 Knapsack optimization, custom Top-K Heap, sorting/searching algorithms, OOP architecture, unit testing.
+- GitHub: https://github.com/bariiqmalik/kisan-mandi-connect
+- Live: https://kisan-mandi-connect.vercel.app
+
+### 5. CityFix — Municipal Infrastructure Repair Prioritizer
+- Stack: Java, Spring Boot, SQL, Data Structures and Algorithms
+- Features: Citizen issue reporting, SQL-based incident management, REST API and JDBC integration, custom Binary Max-Heap, dynamic urgency scoring, priority-based repair dispatch.
+- GitHub: https://github.com/bariiqmalik/cityfix-infrastructure-prioritizer
+
+## Certifications
+- Data Visualisation Job Simulation — Tata, Forage (March 2026)
+- Data Analytics Job Simulation — Deloitte Australia, Forage (March 2026)
+
+## Career Objective
+Become a capable, well-rounded software engineer who designs, builds, and delivers reliable, scalable, and user-focused software solutions. Seeking internships, part-time development opportunities, and collaborative engineering projects.

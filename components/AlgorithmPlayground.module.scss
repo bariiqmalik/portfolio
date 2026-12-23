@@ -1,0 +1,267 @@
+@use '../styles/mixins' as *;
+
+.wrap {
+  border-top: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line);
+  padding-block: clamp(2.5rem, 5vw, 3.75rem);
+  margin-bottom: clamp(3.5rem, 6vw, 5.5rem);
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1.5rem 2.5rem;
+  margin-bottom: 2.25rem;
+}
+
+.label {
+  display: block;
+  @include mono;
+  font-size: 0.62rem;
+  color: var(--accent);
+  margin-bottom: 0.45rem;
+}
+
+.title {
+  @include serif-heading;
+  font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tab {
+  padding: 0.52rem 1rem;
+  @include mono;
+  font-size: 0.62rem;
+  color: var(--ink-muted);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  transition: border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease;
+
+  &:hover {
+    color: var(--ink);
+    border-color: var(--line-strong);
+  }
+}
+
+.tabActive,
+.tabActive:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #070707;
+  font-weight: 500;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 2.5rem 4rem;
+  align-items: center;
+
+  @include respond(md) {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.controlsCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.45rem;
+}
+
+.sliderRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+
+  input[type='range'] {
+    width: 100%;
+    accent-color: var(--accent);
+    cursor: pointer;
+  }
+}
+
+.sliderHead {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+
+  strong {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    color: var(--ink);
+    font-weight: 500;
+  }
+}
+
+.targetRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+.targetBtns {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.targetBtn {
+  padding: 0.32rem 0.7rem;
+  @include mono;
+  font-size: 0.62rem;
+  border: 1px solid var(--line);
+  color: var(--ink-muted);
+
+  &:hover {
+    color: var(--ink);
+  }
+}
+
+.targetActive {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.outputCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  padding-left: 2rem;
+  border-left: 1px solid var(--line);
+
+  @include respond(md) {
+    padding-left: 0;
+    border-left: none;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+  }
+}
+
+.readoutLabel {
+  display: block;
+  @include mono;
+  font-size: 0.6rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.25rem;
+}
+
+.bigNumber {
+  font-family: var(--font-serif);
+  font-size: clamp(3.2rem, 5.8vw, 4.8rem);
+  line-height: 0.92;
+  color: var(--ink);
+}
+
+.medNumber {
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 3.6vw, 3rem);
+  line-height: 1;
+  color: var(--ink);
+}
+
+.mstStats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.statusLine {
+  p {
+    font-size: 0.94rem;
+    line-height: 1.6;
+    color: var(--ink-secondary);
+  }
+
+  strong {
+    color: var(--ink);
+    font-weight: 500;
+  }
+}
+
+.progressBar {
+  position: relative;
+  width: 100%;
+  height: 4px;
+  background: rgba(240, 236, 228, 0.12);
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.22s ease;
+}
+
+.targetMarker {
+  position: absolute;
+  top: -5px;
+  width: 1px;
+  height: 14px;
+  background: var(--ivory-solid);
+}
+
+.mstStage {
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  padding: 0.75rem 1rem;
+}
+
+.svg {
+  width: 100%;
+  max-height: 280px;
+}
+
+.mstControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.ctrlPrimary,
+.ctrlBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.56rem 1.05rem;
+  @include mono;
+  font-size: 0.62rem;
+  border-radius: 2px;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.ctrlPrimary {
+  background: var(--ivory-solid);
+  color: #070707;
+  border: 1px solid var(--ivory-solid);
+
+  &:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+}
+
+.ctrlBtn {
+  border: 1px solid var(--line-strong);
+  color: var(--ink-secondary);
+
+  &:hover:not(:disabled) {
+    border-color: var(--accent);
+    color: var(--ink);
+  }
+
+  &:disabled {
+    opacity: 0.32;
+    cursor: not-allowed;
+  }
+}

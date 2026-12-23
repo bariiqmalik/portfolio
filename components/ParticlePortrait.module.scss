@@ -1,0 +1,22 @@
+.stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.staticImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center top;
+}

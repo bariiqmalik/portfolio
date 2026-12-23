@@ -1,0 +1,178 @@
+@use '../styles/mixins' as *;
+
+.section {
+  padding-block: clamp(5rem, 9vw, 8.5rem);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.wrap {
+  @include wrap;
+}
+
+.topBar {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.eyebrow {
+  @include mono;
+  color: var(--ink-muted);
+
+  strong {
+    color: var(--accent);
+    font-weight: 500;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 1fr) minmax(0, 1.05fr);
+  gap: clamp(3rem, 6vw, 6.5rem);
+  align-items: center;
+
+  @include respond(md) {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+}
+
+.leftCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.leftMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+  @include mono;
+  font-size: 0.6rem;
+  color: var(--ink-muted);
+}
+
+.counter {
+  color: var(--ink-secondary);
+}
+
+.motifStage {
+  position: relative;
+  height: clamp(300px, 36vw, 430px);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.motifGlow {
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  background: radial-gradient(circle, rgba(200, 211, 197, 0.14) 0%, transparent 68%);
+  pointer-events: none;
+}
+
+.motifCaption {
+  text-align: center;
+  @include mono;
+  font-size: 0.62rem;
+  color: var(--ink-muted);
+  margin-bottom: 1.35rem;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+
+  @include respond(sm) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tab {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.05rem 1.15rem;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+
+  &:hover {
+    border-color: var(--ink);
+    color: var(--ink);
+  }
+}
+
+.tabActive,
+.tabActive:hover {
+  background: var(--ivory-solid);
+  border-color: var(--ivory-solid);
+  color: var(--ivory-ink);
+  font-weight: 500;
+}
+
+.tabDetail {
+  h3 {
+    @include serif-heading;
+    font-size: clamp(1.85rem, 3vw, 2.5rem);
+    margin-bottom: 0.55rem;
+  }
+
+  p {
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: var(--ink-secondary);
+    max-width: 48ch;
+  }
+}
+
+.rightCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 560px;
+}
+
+.statement {
+  @include serif-heading;
+  font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+  line-height: 0.96;
+}
+
+.lead {
+  font-size: 1.12rem;
+  color: var(--ink);
+  font-weight: 400;
+}
+
+.body {
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: var(--ink-secondary);
+}
+
+.storyLinkWrap {
+  padding-top: 0.25rem;
+}
+
+.storyLink {
+  @include arrow-link;
+}
+
+.triad {
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--line);
+  @include mono;
+  font-size: 0.58rem;
+  color: var(--ink-muted);
+}
