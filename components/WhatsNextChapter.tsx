@@ -52,6 +52,15 @@ export default function WhatsNextChapter() {
                 View GitHub
                 <ArrowUpRight size={14} strokeWidth={1.6} aria-hidden="true" />
               </a>
+              <a
+                href={PROFILE.links.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.lineBtn}
+              >
+                Instagram (@12.26bm)
+                <ArrowUpRight size={14} strokeWidth={1.6} aria-hidden="true" />
+              </a>
             </div>
           </div>
 

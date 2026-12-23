@@ -33,6 +33,7 @@ export const PROFILE = {
   links: {
     github: 'https://github.com/bariiqmalik',
     linkedin: 'https://www.linkedin.com/in/bariqmaliik',
+    instagram: 'https://www.instagram.com/12.26bm',
   },
   opportunities: [
     'Software Engineering Internships',

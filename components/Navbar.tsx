@@ -168,6 +168,14 @@ export default function Navbar() {
               >
                 LinkedIn <ArrowUpRight size={14} />
               </a>
+              <a
+                href={PROFILE.links.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setMenuOpen(false)}
+              >
+                Instagram <ArrowUpRight size={14} />
+              </a>
             </div>
           </motion.div>
         )}
