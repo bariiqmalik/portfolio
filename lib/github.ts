@@ -44,7 +44,7 @@ export async function fetchNewGitHubRepos(username = 'bariiqmalik'): Promise<Liv
     if (!Array.isArray(data)) return [];
 
     return data
-      .filter((repo) => !repo.fork && !repo.archived)
+      .filter((repo) => !repo.archived)
       .filter((repo) => !EXCLUDED_REPOS.has(repo.name.toLowerCase()))
       .slice(0, 6);
   } catch {
