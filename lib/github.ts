@@ -34,7 +34,7 @@ export async function fetchNewGitHubRepos(username = 'bariiqmalik'): Promise<Liv
         headers: {
           Accept: 'application/vnd.github+json',
         },
-        next: { revalidate: 3600 },
+        next: { revalidate: 60 },
       }
     );
 

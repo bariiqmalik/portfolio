@@ -7,6 +7,8 @@ import BehindCodeChapter from '@/components/BehindCodeChapter';
 import CuriosityChapter from '@/components/CuriosityChapter';
 import WhatsNextChapter from '@/components/WhatsNextChapter';
 
+export const revalidate = 60;
+
 export default function HomePage() {
   return (
     <>
