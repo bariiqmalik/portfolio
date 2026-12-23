@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import { ArrowDown, ArrowUpRight } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, Instagram } from 'lucide-react';
 import { PROFILE } from '@/lib/data/portfolio';
 import { ensureGsapRegistered, prefersReducedMotion } from '@/lib/motion/gsap';
 import { MOTION } from '@/lib/motion/tokens';
@@ -104,6 +104,15 @@ export default function HeroChapter() {
             <a href="#contact" className={styles.underlineCta}>
               <span>Start a conversation</span>
               <ArrowUpRight size={13} strokeWidth={1.6} aria-hidden="true" />
+            </a>
+            <a
+              href={PROFILE.links.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.igChip}
+            >
+              <Instagram size={13} strokeWidth={1.7} aria-hidden="true" />
+              <span>@12.26bm</span>
             </a>
           </div>
         </div>

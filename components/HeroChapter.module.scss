@@ -209,6 +209,27 @@
   }
 }
 
+.igChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 16px;
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--accent-cyan);
+  border: 1px solid var(--accent);
+  background: rgba(200, 211, 197, 0.08);
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s var(--ease);
+
+  &:hover {
+    background: var(--accent);
+    color: #070707;
+    transform: translateY(-2px);
+  }
+}
+
 .cornerRowTop,
 .cornerRowBottom {
   position: relative;
