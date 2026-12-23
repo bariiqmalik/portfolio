@@ -115,6 +115,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       data-motion="on"
     >
       <head>
+        <meta
+          name="google-site-verification"
+          content="nKJvgUZewnu5jLIakJYwPa9sJ84Dm50HuYUGYP6aWYE"
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
