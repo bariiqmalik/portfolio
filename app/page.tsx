@@ -5,6 +5,7 @@ import ProjectsChapter from '@/components/ProjectsChapter';
 import GitHubReposFeed from '@/components/GitHubReposFeed';
 import BehindCodeChapter from '@/components/BehindCodeChapter';
 import CuriosityChapter from '@/components/CuriosityChapter';
+import InstagramGallery from '@/components/InstagramGallery';
 import WhatsNextChapter from '@/components/WhatsNextChapter';
 
 export const revalidate = 60;
@@ -20,6 +21,7 @@ export default function HomePage() {
         <GitHubReposFeed />
         <BehindCodeChapter />
         <CuriosityChapter />
+        <InstagramGallery />
         <WhatsNextChapter />
       </main>
     </>
