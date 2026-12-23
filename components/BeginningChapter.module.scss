@@ -60,10 +60,16 @@
 
 .motifStage {
   position: relative;
-  height: clamp(300px, 36vw, 430px);
+  height: clamp(240px, 34vw, 430px);
+  width: 100%;
+  max-width: 100%;
   display: grid;
   place-items: center;
   overflow: hidden;
+
+  @include respond(sm) {
+    height: 260px;
+  }
 }
 
 .motifGlow {

@@ -349,7 +349,9 @@ export default function SacredGeometryCanvas({ mode }: Props) {
 
       ctx.clearRect(0, 0, w, h);
 
-      const scale = Math.min(w, h) * 0.36;
+      // Keep every 3D structure comfortably inside narrow mobile screens (e.g. iPhone 13)
+      const isNarrow = w < 420;
+      const scale = Math.min(w, h) * (isNarrow ? 0.28 : 0.36);
       const activeMode = modeRef.current;
 
       if (activeMode === 'build') {
